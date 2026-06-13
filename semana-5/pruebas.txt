@@ -1,0 +1,5 @@
+http://localhost:3000
+http://localhost:3000/saludo
+http://localhost:3000/mensaje/juan
+
+Se habrio los archivos de cada uno
